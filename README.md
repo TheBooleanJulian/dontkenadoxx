@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="DontKenaDoxx: Telegram bot that geolocates any photo using Claude Vision and 10-category OSINT analysis" width="100%"></p>
+
 <div align="center">
 
 # DontKenaDoxx
@@ -92,9 +94,14 @@ Deployed on Zeabur via GitHub Actions CI/CD. Push to `dev` triggers a smoke test
 
 - **2026-06-03** — Initial release: full bot with Claude Vision OSINT analysis, 10-category prompt, confidence scoring, rate limiting, Dockerfile, and CI/CD pipeline. Repo rename typo fix (dontkenadobxx → dontkenadoxx).
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
-MIT — use freely, credit appreciated.
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
