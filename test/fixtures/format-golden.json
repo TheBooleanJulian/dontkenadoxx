@@ -1,0 +1,246 @@
+{
+ "full": {
+  "input": {
+   "best_guess": {
+    "location": "Tiong Bahru, Singapore",
+    "confidence": 87,
+    "confidence_label": "High"
+   },
+   "clues": {
+    "text_signage": "Sign reads 'Seng Poh Rd' <b>",
+    "architecture": "1930s SIT flats & art deco",
+    "road_infrastructure": "Left-hand traffic",
+    "vegetation": "None visible",
+    "vehicles": "N/A",
+    "electrical": "",
+    "cultural": "Chinese temple",
+    "environment": "Humid, overcast",
+    "people": "not determinable",
+    "brands": "NTUC FairPrice"
+   },
+   "reasoning": "Left traffic + SIT flats => Singapore.\nSeng Poh Rd confirms Tiong Bahru.",
+   "alternative_locations": [
+    {
+     "location": "Johor Bahru",
+     "confidence": 8,
+     "reason": "Similar climate"
+    },
+    {
+     "location": "Penang",
+     "confidence": 4,
+     "reason": ""
+    },
+    {
+     "location": "Ipoh",
+     "confidence": 2,
+     "reason": "Shophouses"
+    },
+    {
+     "location": "Malacca",
+     "confidence": 1,
+     "reason": "x"
+    }
+   ],
+   "key_evidence": [
+    "Street sign",
+    "SIT architecture"
+   ],
+   "notable_finds": "Phone number 6123 4567 on a shop",
+   "privacy_tip": "The street sign behind you names your road — crop it out."
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>Tiong Bahru, Singapore</code>\n🟢 <code>██████████░░</code> <b>87% — High</b>\n<i>Very likely this place lah — Tiong Bahru, Singapore</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n\n📝 <b>Text & Signage</b>\nSign reads 'Seng Poh Rd' &lt;b&gt;\n\n🏗️ <b>Architecture</b>\n1930s SIT flats &amp; art deco\n\n🛣️ <b>Road & Transport</b>\nLeft-hand traffic\n\n🕌 <b>Cultural Markers</b>\nChinese temple\n\n☁️ <b>Environment</b>\nHumid, overcast\n\n🏪 <b>Brands</b>\nNTUC FairPrice\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nLeft traffic + SIT flats =&gt; Singapore.\nSeng Poh Rd confirms Tiong Bahru.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🏆 <b>KEY EVIDENCE</b>\n• Street sign\n• SIT architecture\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Johor Bahru</b>  <code>█░░░░░░░</code> 8%\n   <i>Similar climate</i>\n🥉 <b>Penang</b>  <code>░░░░░░░░</code> 4%\n🔸 <b>Ipoh</b>  <code>░░░░░░░░</code> 2%\n   <i>Shophouses</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔎 <b>NOTABLE OSINT FINDS</b>\nPhone number 6123 4567 on a shop\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🛡️ <b>PRIVACY TIP</b>\n<i>The strongest clue in this photo:</i>\n<b>The street sign behind you names your road — crop it out.</b>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "empty": {
+  "input": {},
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>Unknown</code>\n🔴 <code>░░░░░░░░░░░░</code> <b>0% — Unknown</b>\n<i>Aiyah, very hard to tell, but maybe Unknown</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "none_clues": {
+  "input": {
+   "best_guess": {
+    "location": "Somewhere",
+    "confidence": 12,
+    "confidence_label": "Very Low"
+   },
+   "clues": {
+    "text_signage": "None"
+   },
+   "notable_finds": "none",
+   "privacy_tip": ""
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>Somewhere</code>\n🔴 <code>█░░░░░░░░░░░</code> <b>12% — Very Low</b>\n<i>Aiyah, very hard to tell, but maybe Somewhere</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_0": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 0,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 0,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🔴 <code>░░░░░░░░░░░░</code> <b>0% — L</b>\n<i>Aiyah, very hard to tell, but maybe X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>░░░░░░░░</code> 0%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_4": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 4,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 4,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🔴 <code>░░░░░░░░░░░░</code> <b>4% — L</b>\n<i>Aiyah, very hard to tell, but maybe X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>░░░░░░░░</code> 4%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_29": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 29,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 29,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🔴 <code>███░░░░░░░░░</code> <b>29% — L</b>\n<i>Aiyah, very hard to tell, but maybe X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>██░░░░░░</code> 29%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_30": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 30,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 30,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟠 <code>████░░░░░░░░</code> <b>30% — L</b>\n<i>Best guess nia, don't quote me — X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>██░░░░░░</code> 30%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_50": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 50,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 50,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟡 <code>██████░░░░░░</code> <b>50% — L</b>\n<i>Probably somewhere around X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>████░░░░</code> 50%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_62": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 62,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 62,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟡 <code>███████░░░░░</code> <b>62% — L</b>\n<i>Probably somewhere around X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>█████░░░</code> 62%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_69": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 69,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 69,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟡 <code>████████░░░░</code> <b>69% — L</b>\n<i>Probably somewhere around X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>██████░░</code> 69%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_70": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 70,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 70,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟢 <code>████████░░░░</code> <b>70% — L</b>\n<i>Very likely this place lah — X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>██████░░</code> 70%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_90": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 90,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 90,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟢 <code>███████████░</code> <b>90% — L</b>\n<i>Confirm plus chop, this one is X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>███████░</code> 90%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "conf_100": {
+  "input": {
+   "best_guess": {
+    "location": "X",
+    "confidence": 100,
+    "confidence_label": "L"
+   },
+   "alternative_locations": [
+    {
+     "location": "Y",
+     "confidence": 100,
+     "reason": "r"
+    }
+   ]
+  },
+  "html": "🗺️ <b>DONTKENADOXX ANALYSIS</b>\n\n📍 <b>LOCATION IDENTIFIED</b>\n<code>X</code>\n🟢 <code>████████████</code> <b>100% — L</b>\n<i>Confirm plus chop, this one is X</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🔍 <b>OSINT CLUES DETECTED</b>\n<i>No specific clues extracted.</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🧠 <b>REASONING</b>\nNo reasoning provided.\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n\n📊 <b>ALTERNATIVE LOCATIONS</b>\n🥈 <b>Y</b>  <code>████████</code> 100%\n   <i>r</i>\n\n━━━━━━━━━━━━━━━━━━━━━━━━━\n<i>🤫 DontKenaDoxx • OSINT Geolocation Bot</i>"
+ },
+ "_error": {
+  "input": "boom <x> eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "html": "❌ <b>Analysis Failed</b>\n\n<code>boom &lt;x&gt; eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</code>\n\nTry sending a clearer, higher-resolution image lah."
+ }
+}

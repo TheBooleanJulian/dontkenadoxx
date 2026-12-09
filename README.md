@@ -6,10 +6,9 @@
 
 **Telegram bot that geolocates any photo using Claude Vision and 10-category OSINT analysis.**
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
 ![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?logo=telegram&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude%20API-D97757)
-![Zeabur](https://img.shields.io/badge/-Zeabur-6C5CE7)
 ![License](https://img.shields.io/badge/license-AGPLv3%20%2B%20Commercial-00D4C8.svg)
 
 </div>
@@ -18,7 +17,7 @@
 
 ## What it does
 
-DontKenaDoxx is a Telegram bot that takes any photo and tells you where it was taken — without needing GPS metadata. It passes the image to Claude Vision with a structured OSINT prompt covering 10 categories of visual evidence (text, architecture, vehicles, vegetation, culture, and more), then returns a formatted location report with a confidence score, top 3 alternative locations, and the strongest determining clues. Built for anyone curious about geolocation tradecraft or wanting to understand how much a photo gives away.
+DontKenaDoxx is a Telegram bot that takes any photo and tells you where it was taken — without needing GPS metadata. It passes the image to a vision model (Claude, Gemini or GPT through the fleet's LLM gateway) with a structured OSINT prompt covering 10 categories of visual evidence (text, architecture, vehicles, vegetation, culture, and more), then returns a formatted location report with a confidence score, top 3 alternative locations, the strongest determining clues, and a privacy tip about what gave the location away. Built for anyone curious about geolocation tradecraft or wanting to understand how much a photo gives away.
 
 ## Features
 
@@ -28,58 +27,60 @@ DontKenaDoxx is a Telegram bot that takes any photo and tells you where it was t
 - Top 3 alternative locations with reasoning
 - Key evidence summary — the 3 strongest determining clues
 - Notable OSINT finds — any actionable specifics such as readable addresses or license plates
+- Privacy tip — the one clue to crop, blur or avoid next time
 - Per-user rate limiting (30s cooldown) to prevent API burn
+- Nothing stored: no database, no logs of locations
 
 ## Tech Stack
 
 | Layer | Choice |
 |---|---|
-| Bot | python-telegram-bot (polling) |
-| AI | Claude API (Anthropic) |
-| Hosting | Zeabur (GitHub CI/CD, dev → main) |
+| Bot | Cloudflare Worker (webhook), [thebooleanjulian-bot-core](https://github.com/TheBooleanJulian/thebooleanjulian-bot-core) JS edition |
+| AI | Vision models through the [thebooleanjulian-llm](https://github.com/TheBooleanJulian/thebooleanjulian-llm) gateway (use case `geo-locate`) |
+| Hosting | Cloudflare Workers (dev → main) |
 
 ## Quick Start
 
 ```bash
 git clone https://github.com/TheBooleanJulian/dontkenadoxx.git
 cd dontkenadoxx
-pip install -r requirements.txt
-cp .env.example .env
-# Edit .env with your tokens
-python bot.py
+npm install
+npm test            # the formatter against golden output from the original Python bot, and the webhook flow
 ```
 
 ## Configuration
 
-| Variable | Required | Description |
-|---|---|---|
-| `TELEGRAM_BOT_TOKEN` | ✅ | Bot token from @BotFather |
-| `ANTHROPIC_API_KEY` | ✅ | Anthropic API key |
-| `CLAUDE_MODEL` | ❌ | Model to use (default: `claude-sonnet-4-6`) |
+Secrets (`npx wrangler secret put <NAME>`; for `npx wrangler dev`, copy `.dev.vars.example` to `.dev.vars`):
 
-**Model options:**
-- `claude-sonnet-4-6` — Fast, cost-effective (default)
-- `claude-opus-4-8` — Best accuracy, higher cost — recommended for serious OSINT
+| Secret | Description |
+|---|---|
+| `BOT_TOKEN` | Bot token from @BotFather (was `TELEGRAM_BOT_TOKEN`) |
+| `WEBHOOK_SECRET` | Any long random string; Telegram sends it back on every update |
+
+There is no model key in the bot any more: the gateway holds the provider keys. The model is chosen in the gateway.
+It defaults to Gemini first; to keep Claude Sonnet first as before, set the gateway var
+`ORDER_GEO_LOCATE = anthropic,gemini,openai` (Cloudflare dashboard → Workers → thebooleanjulian-llm → Variables).
 
 ## Project Structure
 
 ```
 dontkenadoxx/
-├── bot.py                  # Entry point, handler registration
-├── handlers/
-│   ├── commands.py         # /start, /help
-│   └── photo.py            # Photo handler + rate limiting
-├── utils/
-│   ├── analyzer.py         # Claude Vision + OSINT system prompt
-│   └── formatter.py        # Telegram HTML message formatting
-├── .github/workflows/      # CI/CD pipeline
-├── Dockerfile
-└── requirements.txt
+├── worker.js               # webhook, /start, /help, photo handler + cooldown, gateway call
+├── core.js                 # OSINT prompt, texts, Telegram HTML formatter (pure)
+├── test/                   # incl. fixtures/format-golden.json from the Python formatter
+├── wrangler.jsonc
+└── .github/workflows/      # CI: tests, then dev → main
 ```
 
 ## Deployment
 
-Deployed on Zeabur via GitHub Actions CI/CD. Push to `dev` triggers a smoke test, auto-merges to `main`, and Zeabur deploys from there. Set `TELEGRAM_BOT_TOKEN` and `ANTHROPIC_API_KEY` in the Zeabur dashboard environment variables.
+Push to `dev` runs the tests and fast-forwards `main`. To go live on Workers:
+
+1. Uncomment `routes` in `wrangler.jsonc` and set `BOT_USERNAME`.
+2. Set the two secrets above, then `npx wrangler deploy` (or connect Workers Builds to `main`). `/healthz` should say `ok`.
+3. `https://api.telegram.org/bot<BOT_TOKEN>/setWebhook?url=https://dontkenadoxx.thebooleanjulian.dev/webhook&secret_token=<WEBHOOK_SECRET>`.
+   This also stops the old polling bot from receiving updates, so shut down the Zeabur service.
+4. Add the repo to `thebooleanjulian-bot-core/deploy/workers-fleet.json` so bot-core updates redeploy it.
 
 ## Status / Roadmap
 
@@ -87,11 +88,13 @@ Deployed on Zeabur via GitHub Actions CI/CD. Push to `dev` triggers a smoke test
 - [x] Confidence scoring and alternative locations
 - [x] Rate limiting per user
 - [x] Dockerised deployment on Zeabur
+- [x] Ported to a Cloudflare Worker on the fleet LLM gateway, with tests
 - [ ] Reverse image search integration
 - [ ] `/history` command to review past analyses
 
 ## Changelog
 
+- **2026-12-10** — Ported from a Python polling bot on Zeabur to a Cloudflare Worker (webhook). Model calls go through the thebooleanjulian-llm gateway (`geo-locate`); messages are byte-identical to the Python formatter (golden tests). Long reports are trimmed to Telegram's 4096-character limit instead of failing; image files over 5 MB are refused.
 - **2026-06-03** — Initial release: full bot with Claude Vision OSINT analysis, 10-category prompt, confidence scoring, rate limiting, Dockerfile, and CI/CD pipeline. Repo rename typo fix (dontkenadobxx → dontkenadoxx).
 
 <!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
