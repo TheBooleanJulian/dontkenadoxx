@@ -8,28 +8,21 @@ on:
 
 jobs:
   smoke-test:
-    name: Smoke Test
+    name: Worker tests
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: "22"
+          cache: npm
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - run: npm ci --no-audit --no-fund
 
-      - name: Syntax check — all Python files
-        run: python -m py_compile bot.py handlers/commands.py handlers/photo.py utils/analyzer.py utils/formatter.py
-
-      - name: Import check
-        env:
-          TELEGRAM_BOT_TOKEN: "dummy_token_for_import_check"
-          ANTHROPIC_API_KEY: "dummy_key_for_import_check"
-        run: python -c "from utils.analyzer import OSINT_SYSTEM_PROMPT; from utils.formatter import format_analysis; print('✅ Imports OK')"
+      - run: npm test
 
   auto-merge-to-main:
     name: Auto-merge dev → main
@@ -50,4 +43,4 @@ jobs:
           git checkout main
           git merge dev --ff-only
           git push origin main
-          echo "✅ Merged dev → main — Zeabur will pick this up automatically."
+          echo "✅ Merged dev → main — Workers Builds deploys main (or run npx wrangler deploy)."
