@@ -38,6 +38,12 @@ DontKenaDoxx is a Telegram bot that takes any photo and tells you where it was t
 | AI | Claude API (Anthropic) |
 | Hosting | Zeabur (GitHub CI/CD, dev → main) |
 
+## Screenshots
+
+Demo chat with sample data, drawn from the bot's own message code. It is not a capture of a real Telegram conversation.
+
+![Demo chat: a sample street picture answered with a location guess, clues and reasoning](docs/screenshots/demo-chat.png)
+
 ## Quick Start
 
 ```bash
