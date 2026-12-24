@@ -1,0 +1,16 @@
+{
+  "name": "dontkenadoxx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot: OSINT-style geolocation of a photo, with a privacy tip. Cloudflare Worker.",
+  "type": "module",
+  "main": "worker.js",
+  "scripts": {
+    "test": "node --test",
+    "deploy": "npx wrangler deploy"
+  },
+  "dependencies": {
+    "thebooleanjulian-bot-core": "github:TheBooleanJulian/thebooleanjulian-bot-core#main"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
